@@ -1,10 +1,16 @@
 # Jeroenzeelmaekers Tap
 
-## How do I install these formulae?
+This tap no longer hosts any formulae.
 
-`brew install jeroenzeelmaekers/tap/<formula>`
+## simls
 
-Or `brew tap jeroenzeelmaekers/tap` and then `brew install <formula>`.
+The `simls` formula moved into the [simls repository](https://github.com/jeroenzeelmaekers/simls) itself. To install it:
+
+```shell
+brew untap jeroenzeelmaekers/tap
+brew tap jeroenzeelmaekers/simls https://github.com/jeroenzeelmaekers/simls
+brew install jeroenzeelmaekers/simls/simls
+```
 
 ## Documentation
 
